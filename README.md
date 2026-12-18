@@ -1,6 +1,6 @@
-![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)
-![rank](https://make.fun/badge/best-card-game-20261218-0000/Qw1ko0w/emberfall-card-game/rank.svg)
-![reward](https://make.fun/badge/best-card-game-20261218-0000/Qw1ko0w/emberfall-card-game/reward.svg)
+[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/Qw1ko0w/emberfall-card-game/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/Qw1ko0w/emberfall-card-game/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 
 # EMBERFALL — A Solo Card Battler
 
